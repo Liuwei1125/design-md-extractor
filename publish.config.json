@@ -1,0 +1,32 @@
+{
+  "slug": "design-md-extractor",
+  "displayName": "Design.md Extractor",
+  "version": "0.1.0",
+  "tags": ["design", "web", "codex", "local-first"],
+  "icon": "FileCode",
+  "owner": "@liuwei1125 · Liuwei1125",
+  "clawscanNote": "Local-first skill that generates DESIGN.md from an explicitly provided webpage URL. It runs Playwright locally, does not call AI/model APIs, and does not upload page data.",
+  "changelog": "Initial publishable release with bundled extractor core and local Playwright-based extraction.",
+  "onetool": {
+    "skillName": "Design.md Extractor",
+    "englishId": "design-md-extractor",
+    "scenario": "AI Agent / Design / Frontend",
+    "briefDescription": "从网页链接本地抽取设计 token 并生成 AI 友好的 design.md。",
+    "space": "个人空间",
+    "icon": "选择内置 FileCode 或相近图标"
+  },
+  "package": {
+    "include": [
+      "SKILL.md",
+      "README.md",
+      "README.zh-CN.md",
+      "package.json",
+      "pnpm-lock.yaml",
+      "agents",
+      "scripts",
+      "references",
+      "fixtures",
+      "lib"
+    ]
+  }
+}
