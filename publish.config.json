@@ -2,7 +2,7 @@
   "slug": "design-md-extractor",
   "displayName": "Design.md Extractor",
   "version": "0.1.0",
-  "tags": ["design", "web", "codex", "local-first"],
+  "tags": ["design", "web", "agent", "local-first"],
   "icon": "FileCode",
   "owner": "@liuwei1125 · Liuwei1125",
   "clawscanNote": "Local-first skill that generates DESIGN.md from an explicitly provided webpage URL. It runs Playwright locally, does not call AI/model APIs, and does not upload page data.",
